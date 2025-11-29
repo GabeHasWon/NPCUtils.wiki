@@ -1,6 +1,19 @@
 Welcome!
 
 This page will document and mostly mirror XML docs for all relevant tools in the mod.
+
+To begin, all you need to do is add this to your mod's Load (or any other Load method if desired):
+
+```cs
+	public override void Load()
+	{
+		NPCUtils.NPCUtils.AutoloadModBannersAndCritters(this);
+		NPCUtils.NPCUtils.TryLoadBestiaryHelper();
+	}
+```
+
+This will load the bestiary helper and critter/banner autoloaders. If you do not use one of the features, feel free to skip it.
+
 ## NPC Critter Autoloading
 The `AutoloadCritter` attribute, applied to ModNPC classes, will automatically generate a critter item for the given NPC and automatically apply it to an NPC. 
 Simply doing
