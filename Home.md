@@ -26,7 +26,7 @@ Is all that is needed. The internal name of the item will be `ModNPCNameItem`, s
 
 This **REQUIRES** calling `NPCUtils.NPCUtils.AutoloadModBannersAndCritters(this);` in  your Mod's `Load()` method.
 ## Bestiary Simplification
-Removes all bestiary boilerplate. Rather than manually defining localized values and specifying biomes, the entry will automatically use localization and a string can be used to define biomes, events, times, visuals and invasions.
+Removes all bestiary boilerplate for **vanilla conditions only**. Rather than manually defining localized values and specifying biomes, the entry will automatically use localization and a string can be used to define biomes, events, times, visuals and invasions.
 All you need for this is:
 ```cs
 public override void SetBestiary(BestiaryDatabase database, BestiaryEntry bestiaryEntry)
@@ -70,7 +70,7 @@ Goblin Pirates Martian Invasions.PumpkinMoon Invasions.FrostMoon OldOnesArmy Fro
 
 Tags disambiguated with a prefix, i.e. `Event.Frostmoon` may not be disambiguated; the first loaded tag under a name will be simply `FrostMoon`. Modded tags will be attached as normal.
 
-This **REQUIRES** calling `NPCUtils.NPCUtils.TryLoadBestiaryHelper();` in order to be used properly.
+This **REQUIRES** calling `NPCUtils.NPCUtils.TryLoadBestiaryHelper();` in order to be used properly. Furthermore, modded biomes, conditions and other elements are not supported.
 ## Banner Autoloading
 Similar to AutoloadCritter, the `AutoloadBanner` attribute will automatically generate a tile and item for the associated NPC's banner.
 Simply do 
