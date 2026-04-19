@@ -24,7 +24,7 @@ public class MyCritter : ModNPC
 
 Is all that is needed. The internal name of the item will be `ModNPCNameItem`, so in this case it'd be `MyCritterItem`.
 
-This **REQUIRES** calling `NPCUtils.NPCUtils.AutoloadModBannersAndCritters(this);` in  your Mod's `Load()` method. Subsequently, `NPCUtils.NPCUtils.UnloadMod(this);` should be called in your mod's `Unload()` to safely unload your mod.
+This **REQUIRES** calling `NPCUtils.NPCUtils.AutoloadModBannersAndCritters(this);` in  your Mod's `Load()` method.
 ## Bestiary Simplification
 Removes all bestiary boilerplate. Rather than manually defining localized values and specifying biomes, the entry will automatically use localization and a string can be used to define biomes, events, times, visuals and invasions.
 All you need for this is:
@@ -70,7 +70,7 @@ Goblin Pirates Martian Invasions.PumpkinMoon Invasions.FrostMoon OldOnesArmy Fro
 
 Tags disambiguated with a prefix, i.e. `Event.Frostmoon` may not be disambiguated; the first loaded tag under a name will be simply `FrostMoon`. Modded tags will be attached as normal.
 
-This **REQUIRES** calling `NPCUtils.NPCUtils.TryLoadBestiaryHelper();` in order to be used properly. Subsequently, `NPCUtils.NPCUtils.UnloadBestiaryHelper();` should be called in your mod's `Unload()` to safely unload your mod.
+This **REQUIRES** calling `NPCUtils.NPCUtils.TryLoadBestiaryHelper();` in order to be used properly.
 ## Banner Autoloading
 Similar to AutoloadCritter, the `AutoloadBanner` attribute will automatically generate a tile and item for the associated NPC's banner.
 Simply do 
@@ -81,7 +81,7 @@ public class MyModNPC : ModNPC
 
 to do so. The internal name of the tile and item will be `NPCNameBanner` and `NPCNameBannerItem`. For example, this NPC would have `MyModNPCBanner` as the tile and `MyModNPCBannerItem` as the item.
 
-This **REQUIRES** calling `NPCUtils.NPCUtils.AutoloadModBannersAndCritters(this);` in  your Mod's `Load()` method. Subsequently, `NPCUtils.NPCUtils.UnloadMod(this);` should be called in your mod's `Unload()` to safely unload your mod.
+This **REQUIRES** calling `NPCUtils.NPCUtils.AutoloadModBannersAndCritters(this);` in  your Mod's `Load()` method.
 ## NPCLoot Tools
 Finally, NPC Loot tools. NPCUtils primarily adds in tools to simplify common patterns when using NPCLoot.
 There are a lot of helper methods. I will simply link the file as all of the methods are already documented; and in-IDE they are easy to use and understand as well. [Here you are if you wish to check it out.](https://github.com/GabeHasWon/NPCUtils/blob/master/LootExtensions.cs)
